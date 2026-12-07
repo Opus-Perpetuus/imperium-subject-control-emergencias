@@ -1,0 +1,9 @@
+{
+  "feature": "control-emergencias",
+  "action": "Launch con bun run local del commit ed922a6 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3205; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/control-emergencias.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-control-emergencias). subject-control-emergencias.registro-emergencias GET /registro-emergencias vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/control-emergencias/doctor.json",
+    "evidence/control-emergencias/registro-emergencias.json"
+  ]
+}
