@@ -1,0 +1,16 @@
+{
+  "health": {
+    "status": 200,
+    "ms": 0,
+    "body": {
+      "status": "ok",
+      "service": "subject-control-emergencias",
+      "ready": true,
+      "time": "2026-12-07T00:26:50.185Z"
+    }
+  },
+  "manifest_technicalId": "subject-control-emergencias",
+  "manifest_status": 200,
+  "root_ok": true,
+  "pasa": true
+}
