@@ -16,10 +16,12 @@ import { libro_cuentas_module } from "./modules/libro-cuentas/libro-cuentas.rout
 import { base_volcanica_module } from "./modules/base-volcanica/base-volcanica.routes.ts";
 import { categoria_base_volcanica_module } from "./modules/categoria-base-volcanica/categoria-base-volcanica.routes.ts";
 import { seed_demo } from "./seed.ts";
+import { CORONIUM_LOGO_ICON } from "./logo/coronium-logo.ts";
 
 export const SUBJECT = define_subject({
   id: "SUBJECT-control-emergencias",
   name: "Control de emergencias",
+  icon: CORONIUM_LOGO_ICON,
   version: pkg.version,
   image: `ghcr.io/opus-perpetuus/subject-control-emergencias:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
