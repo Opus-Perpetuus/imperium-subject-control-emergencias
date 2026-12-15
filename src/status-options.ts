@@ -21,11 +21,11 @@ export type RescateAnimalStatus =
   (typeof RESCATE_ANIMAL_STATUS)[keyof typeof RESCATE_ANIMAL_STATUS];
 
 export const RESCATE_ANIMAL_STATUS_OPTIONS: StatusOption[] = [
-  { value: RESCATE_ANIMAL_STATUS.rescatado, label: "Rescatado", color: "#198754", icon: "fas fa-check-circle" },
-  { value: RESCATE_ANIMAL_STATUS.desaparecido, label: "Desaparecido", color: "#ffc107", icon: "fas fa-search" },
-  { value: RESCATE_ANIMAL_STATUS.en_acogida, label: "En acogida", color: "#0d6efd", icon: "fas fa-home" },
-  { value: RESCATE_ANIMAL_STATUS.adoptado, label: "Adoptado", color: "#198754", icon: "fas fa-heart" },
-  { value: RESCATE_ANIMAL_STATUS.fallecido, label: "Fallecido", color: "#6c757d", icon: "fas fa-cross" },
+  { value: RESCATE_ANIMAL_STATUS.rescatado, label: "Rescatado", color: "#198754", icon: "check-circle" },
+  { value: RESCATE_ANIMAL_STATUS.desaparecido, label: "Desaparecido", color: "#ffc107", icon: "search" },
+  { value: RESCATE_ANIMAL_STATUS.en_acogida, label: "En acogida", color: "#0d6efd", icon: "house" },
+  { value: RESCATE_ANIMAL_STATUS.adoptado, label: "Adoptado", color: "#198754", icon: "heart" },
+  { value: RESCATE_ANIMAL_STATUS.fallecido, label: "Fallecido", color: "#6c757d", icon: "cross" },
 ];
 
 export function status_label(options: StatusOption[], value: unknown): string {
